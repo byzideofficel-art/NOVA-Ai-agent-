@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" fill="none">
+  <rect width="512" height="512" rx="112" fill="#060B18" />
+  <rect x="24" y="24" width="464" height="464" rx="96" fill="#0B1328" stroke="#1E293B" stroke-width="4" />
+  <defs>
+    <linearGradient id="novaGrad" x1="120" y1="96" x2="392" y2="416" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#3B82F6" />
+      <stop offset="55%" stop-color="#6366F1" />
+      <stop offset="100%" stop-color="#8B5CF6" />
+    </linearGradient>
+  </defs>
+  <path d="M256 84L396 164V348L256 428L116 348V164L256 84Z" stroke="url(#novaGrad)" stroke-width="20" stroke-linejoin="round" fill="#0E1730" />
+  <path d="M188 332V180L324 332V180" stroke="url(#novaGrad)" stroke-width="28" stroke-linecap="round" stroke-linejoin="round" />
+</svg>

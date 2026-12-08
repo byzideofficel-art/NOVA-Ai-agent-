@@ -1,0 +1,6 @@
+{
+  "name": "NOVA AI",
+  "description": "NOVA AI — Your Intelligent AI Assistant for real-time Bengali and English chat, voice assistant, and mobile-first PWA experience.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

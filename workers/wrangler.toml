@@ -1,0 +1,16 @@
+name = "nova-ai-worker"
+main = "src/index.ts"
+compatibility_date = "2026-03-01"
+
+[vars]
+AI_PROVIDER = "gemini"
+AI_DEFAULT_MODEL = "gemini-4-hydrogen"
+ALLOWED_ORIGINS = "https://nova-ai.example.com"
+
+# Configure secrets via Wrangler CLI (never commit secrets):
+# npx wrangler secret put GEMINI_API_KEY
+# npx wrangler secret put SUPABASE_URL
+# npx wrangler secret put SUPABASE_ANON_KEY
+# npx wrangler secret put SUPABASE_SERVICE_ROLE_KEY
+# npx wrangler secret put OPENAI_API_KEY
+# npx wrangler secret put ANTHROPIC_API_KEY
